@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="328" viewBox="0 0 840 328" role="img" aria-labelledby="title desc">
+<title id="title">Attainment of the envelope at seven fifteenths</title>
+<desc id="desc">For one, three and six rows the origin is attainable. The intervals expand from i over twice the row count to twice i over three times the row count. At six rows the last four intervals join. Three gaps remain.</desc>
+<style>text{font-family:"Segoe UI",Arial,sans-serif;font-size:19px;fill:#17384e}.hd{font-size:24px;font-weight:bold}.sm{font-size:17px}</style>
+<rect width="840" height="328" rx="12" fill="#f2f6f6"/>
+<text x="29" y="38" class="hd">Where the envelope is attained</text>
+<path stroke="#0a7260" stroke-width="11" d="M492 32h35"/><text x="539" y="38">Attained</text>
+<path stroke="#b5c7ca" stroke-width="4" d="M663 32h35"/><text x="710" y="38">Gap</text>
+<path stroke="#c3d2d6" stroke-width="1" stroke-dasharray="3 4" d="M144 64v181"/><text x="144" y="267" text-anchor="middle">0</text>
+<path stroke="#c3d2d6" stroke-width="1" stroke-dasharray="3 4" d="M306 64v181"/><text x="306" y="267" text-anchor="middle">1/6</text>
+<path stroke="#c3d2d6" stroke-width="1" stroke-dasharray="3 4" d="M468 64v181"/><text x="468" y="267" text-anchor="middle">1/3</text>
+<path stroke="#c3d2d6" stroke-width="1" stroke-dasharray="3 4" d="M630 64v181"/><text x="630" y="267" text-anchor="middle">1/2</text>
+<path stroke="#c3d2d6" stroke-width="1" stroke-dasharray="3 4" d="M792 64v181"/><text x="792" y="267" text-anchor="middle">2/3</text>
+<text x="27" y="100">1 row</text><path d="M144 94H792" stroke="#b5c7ca" stroke-width="4"/><circle cx="144" cy="94" r="6" fill="#0a7260"/>
+<rect x="630" y="88" width="162" height="12" fill="#0a7260"/>
+<text x="27" y="162">3 rows</text><path d="M144 156H792" stroke="#b5c7ca" stroke-width="4"/><circle cx="144" cy="156" r="6" fill="#0a7260"/>
+<rect x="306" y="150" width="54" height="12" fill="#0a7260"/>
+<rect x="468" y="150" width="108" height="12" fill="#0a7260"/>
+<rect x="630" y="150" width="162" height="12" fill="#0a7260"/>
+<text x="27" y="224">6 rows</text><path d="M144 218H792" stroke="#b5c7ca" stroke-width="4"/><circle cx="144" cy="218" r="6" fill="#0a7260"/>
+<rect x="225" y="212" width="27" height="12" fill="#0a7260"/>
+<rect x="306" y="212" width="54" height="12" fill="#0a7260"/>
+<rect x="387" y="212" width="81" height="12" fill="#0a7260"/>
+<rect x="468" y="212" width="108" height="12" fill="#0a7260"/>
+<rect x="549" y="212" width="135" height="12" fill="#0a7260"/>
+<rect x="630" y="212" width="162" height="12" fill="#0a7260"/>
+<text x="468" y="308" text-anchor="middle">Transformed deficit  y = 1 / (8/15 + δ) − 1</text>
+</svg>

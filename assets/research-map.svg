@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="522" viewBox="0 0 1160 522" role="img" aria-labelledby="title desc">
+<title id="title">Nine questions about approximation, information and recovery</title>
+<desc id="desc">Sequential pivots and best columns share a trace target. The attention route connects cache certificates to measuring queries and choosing stored values. Diagonal certification leads to graph rounding, recovery across ranks and the geometry of phase distributions.</desc>
+<style>text{font-family:"Segoe UI",Arial,sans-serif}.cap{font-size:13px;font-weight:bold;letter-spacing:1.2px}.lead{font-size:22px;font-weight:bold}.sub{font-size:17px;font-weight:bold}.body{font-size:16px;fill:#304f60}.label{font-size:15px;fill:#405d65;font-weight:bold}.wire{fill:none;stroke:#647e83;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}</style>
+<rect width="1160" height="522" rx="16" fill="#f4f7f5"/>
+<g class="wire"><path d="M293 104V128H240V158 M293 128H867V104 M797 158V128 M240 258V295H128V337 M240 295H354V337 M797 258V295 M806 295V337 M580 337V295H1032V337"/><path stroke="#957fad" stroke-dasharray="6 7" d="M806 465V487H1032V465"/></g>
+<g fill="#647e83"><circle cx="240" cy="295" r="4"/><circle cx="797" cy="295" r="4"/><circle cx="293" cy="128" r="4"/><circle cx="797" cy="128" r="4"/></g>
+<rect x="409" y="111" width="342" height="31" fill="#f4f7f5"/><text x="580" y="133" class="label" text-anchor="middle">One trace target, two access models</text>
+<g transform="translate(24,20)"><rect width="538" height="84" rx="8" fill="#16374d" stroke="#16374d"/>
+<text class="cap" fill="#bee5dc" x="16" y="25">SEQUENTIAL PIVOTS</text>
+<text class="lead" fill="#fff" x="16" y="59">How many draws suffice?</text>
+</g>
+<g transform="translate(598,20)"><rect width="538" height="84" rx="8" fill="#16374d" stroke="#16374d"/>
+<text class="cap" fill="#bee5dc" x="16" y="25">BEST COLUMNS</text>
+<text class="lead" fill="#fff" x="16" y="59">What can the best subset achieve?</text>
+</g>
+<g transform="translate(24,158)"><rect width="434" height="100" rx="8" fill="#e3f2ec" stroke="#84b7aa"/>
+<text class="cap" fill="#0a6456" x="14" y="25">ATTENTION · CACHE CERTIFICATES</text>
+<text class="lead" x="14" y="55" fill="#17384e">How accurate is this stored bank?</text>
+<text class="body" x="14" y="82">Check the output over every allowed query.</text>
+</g>
+<g transform="translate(476,158)"><rect width="660" height="100" rx="8" fill="#f9ecdf" stroke="#cfaa83"/>
+<text class="cap" fill="#894926" x="14" y="25">MATRICES · DIAGONAL CERTIFICATION</text>
+<text class="lead" x="14" y="55" fill="#17384e">When is it safe to answer?</text>
+<text class="body" x="14" y="82">A duty to answer at one reference puts a price on unread pairs.</text>
+</g>
+<g transform="translate(24,337)"><rect width="208" height="128" rx="8" fill="#fff" stroke="#84b7aa"/>
+<text class="cap" fill="#0a6456" x="14" y="25">QUERY DIMENSION</text>
+<text class="sub" x="14" y="55" fill="#17384e">What must we send?</text>
+<text class="body" x="14" y="82">Count the coordinates</text>
+<text class="body" x="14" y="104">a decoder needs.</text>
+</g>
+<rect x="24" y="302" width="1112" height="25" fill="#f4f7f5"/><text x="128" y="321" class="label" text-anchor="middle">Observe the query</text>
+<g transform="translate(250,337)"><rect width="208" height="128" rx="8" fill="#fff" stroke="#84b7aa"/>
+<text class="cap" fill="#0a6456" x="14" y="25">VALUE SELECTION</text>
+<text class="sub" x="14" y="55" fill="#17384e">Which values fit?</text>
+<text class="body" x="14" y="82">Choose one word per</text>
+<text class="body" x="14" y="104">row for all queries.</text>
+</g>
+<text x="354" y="321" class="label" text-anchor="middle">Choose the cache</text>
+<g transform="translate(476,337)"><rect width="208" height="128" rx="8" fill="#fff" stroke="#9fb2bd"/>
+<text class="cap" fill="#425f6e" x="14" y="25">GRAPH ROUNDING</text>
+<text class="sub" x="14" y="55" fill="#17384e">What do zeros hide?</text>
+<text class="body" x="14" y="82">Compare projection</text>
+<text class="body" x="14" y="104">and coloring.</text>
+</g>
+<text x="580" y="321" class="label" text-anchor="middle">Specify the zeros</text>
+<g transform="translate(702,337)"><rect width="208" height="128" rx="8" fill="#fff" stroke="#cfaa83"/>
+<text class="cap" fill="#894926" x="14" y="25">RECOVERY</text>
+<text class="sub" x="14" y="55" fill="#17384e">Who must we serve?</text>
+<text class="body" x="14" y="82">Serve every input of</text>
+<text class="body" x="14" y="104">sufficiently low rank.</text>
+</g>
+<text x="806" y="321" class="label" text-anchor="middle">Extend the duty</text>
+<g transform="translate(928,337)"><rect width="208" height="128" rx="8" fill="#fff" stroke="#a69abd"/>
+<text class="cap" fill="#594280" x="14" y="25">ORBIT RECORDS</text>
+<text class="sub" x="14" y="55" fill="#17384e">How far from fair?</text>
+<text class="body" x="14" y="82">Measure the distance</text>
+<text class="body" x="14" y="104">of a law to symmetry.</text>
+</g>
+<text x="1032" y="321" class="label" text-anchor="middle">Guess a phase</text>
+<text class="label" x="917" y="508" text-anchor="middle">Preserve the phase law during recovery</text></svg>
